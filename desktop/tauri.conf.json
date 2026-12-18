@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Låtlistan Light",
+  "version": "1.0.0",
+  "identifier": "se.criteroconsulting.latlistanlight",
+  "build": { "frontendDist": "public" },
+  "app": {
+    "windows": [],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.png"],
+    "resources": {
+      "resurser/latlistan": "spel",
+      "node.app": "node.app"
+    },
+    "category": "Game",
+    "shortDescription": "Musikspelet där gästerna placerar låtar rätt i tid",
+    "longDescription": "Låtlistan Light är ett sällskapsspel för en kväll med vänner. Värden väljer teman och kör spelet på datorn, gästerna går med från mobilen via en QR-kod och placerar låtar rätt i tid. Inga konton och inga nycklar.",
+    "copyright": "Copyright © 2026 Critero Consulting AB",
+    "macOS": { "minimumSystemVersion": "13.5", "exceptionDomain": "127.0.0.1" }
+  }
+}

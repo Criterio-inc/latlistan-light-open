@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main-capability",
+  "description": "Behörigheter för huvudfönstret",
+  "windows": ["main"],
+  "permissions": ["core:default", "core:window:default", "core:webview:default", "dialog:allow-message"]
+}

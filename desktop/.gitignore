@@ -1,0 +1,5 @@
+target/
+gen/
+resurser/
+node.app/Contents/MacOS/node
+icons/

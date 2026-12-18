@@ -1,0 +1,62 @@
+# Rockklassiker. Artist | Titel | År
+Elvis Presley | Jailhouse Rock | 1957
+The Kinks | You Really Got Me | 1964
+The Animals | The House of the Rising Sun | 1964
+The Rolling Stones | (I Can't Get No) Satisfaction | 1965
+The Who | My Generation | 1965
+The Doors | Light My Fire | 1967
+The Jimi Hendrix Experience | Purple Haze | 1967
+Creedence Clearwater Revival | Proud Mary | 1969
+Led Zeppelin | Whole Lotta Love | 1969
+Black Sabbath | Paranoid | 1970
+Led Zeppelin | Stairway to Heaven | 1971
+Deep Purple | Smoke on the Water | 1972
+David Bowie | Starman | 1972
+Lynyrd Skynyrd | Sweet Home Alabama | 1974
+Queen | Bohemian Rhapsody | 1975
+Eagles | Hotel California | 1976
+Fleetwood Mac | Go Your Own Way | 1977
+Status Quo | Rockin' All Over the World | 1977
+Dire Straits | Sultans of Swing | 1978
+AC/DC | Highway to Hell | 1979
+The Clash | London Calling | 1979
+The Police | Message in a Bottle | 1979
+Kiss | I Was Made for Lovin' You | 1979
+Queen | Another One Bites the Dust | 1980
+AC/DC | Back in Black | 1980
+Joan Jett & The Blackhearts | I Love Rock 'n' Roll | 1981
+Survivor | Eye of the Tiger | 1982
+Toto | Africa | 1982
+Van Halen | Jump | 1984
+Bruce Springsteen | Born in the U.S.A. | 1984
+Bryan Adams | Summer of '69 | 1984
+Bon Jovi | Livin' on a Prayer | 1986
+Europe | The Final Countdown | 1986
+Guns N' Roses | Sweet Child o' Mine | 1987
+U2 | With or Without You | 1987
+Def Leppard | Pour Some Sugar on Me | 1987
+Metallica | Enter Sandman | 1991
+Nirvana | Smells Like Teen Spirit | 1991
+R.E.M. | Losing My Religion | 1991
+Pearl Jam | Alive | 1991
+Red Hot Chili Peppers | Under the Bridge | 1991
+The Cranberries | Zombie | 1994
+Green Day | Basket Case | 1994
+Oasis | Wonderwall | 1995
+Blur | Song 2 | 1997
+Foo Fighters | Everlong | 1997
+Bon Jovi | It's My Life | 2000
+The Hives | Hate to Say I Told You So | 2000
+Linkin Park | In the End | 2000
+The White Stripes | Seven Nation Army | 2003
+The Killers | Mr. Brightside | 2004
+Franz Ferdinand | Take Me Out | 2004
+Arctic Monkeys | I Bet You Look Good on the Dancefloor | 2005
+Foo Fighters | The Pretender | 2007
+Kings of Leon | Sex on Fire | 2008
+Muse | Uprising | 2009
+Imagine Dragons | Radioactive | 2012
+Arctic Monkeys | Do I Wanna Know? | 2013
+Royal Blood | Figure It Out | 2014
+Ghost | Square Hammer | 2016
+Greta Van Fleet | Highway Tune | 2017
